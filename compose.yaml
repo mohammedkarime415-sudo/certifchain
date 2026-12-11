@@ -16,3 +16,4 @@ services:
 
 volumes:                        # déclaration des volumes utilisés plus haut
   redis-data:                   # volume géré par Docker : il survit à la suppression des conteneurs
+
